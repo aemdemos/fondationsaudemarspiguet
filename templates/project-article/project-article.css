@@ -99,6 +99,10 @@ body.biencommun main .section.details-sidebar h1 {
     font-weight: 300;
 }
 
+.project-article-template .details-sidebar .project-article-inner .default-content-wrapper p strong {
+    font-weight: 700;
+}
+
 .project-article-template .details-sidebar .project-article-inner a {
     color: var(--text-color);
 }
