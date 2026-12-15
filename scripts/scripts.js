@@ -214,7 +214,7 @@ function getPolicyTemplateDynamicData(main) {
           const datechanged = pageData.lastModified;
           const date = new Date(datechanged * 1000);
           const formattedEng = `${date.toLocaleDateString('en-US', { month: 'short' })} ${date.getDate()}, ${date.getFullYear()}`;
-          const formattedFr = `${date.getDate()} ${date.toLocaleDateString('fr-FR', { month: 'long' })}, ${date.getFullYear()}`;
+          const formattedFr = `${date.getDate()} ${date.toLocaleDateString('fr-FR', { month: 'long' })} ${date.getFullYear()}`;
           // fetch placeholders based on current language
           const currentLanguage = getLanguage();
           const placeholders = await fetchPlaceholders(currentLanguage);
@@ -231,9 +231,9 @@ function getPolicyTemplateDynamicData(main) {
             }
           } else if (currentLanguage === 'fr') {
             if (pageSlug === 'declaration-de-confidentialite') {
-              info.textContent = `${placeholders.privacyPolicyUpdateText} ${strFr}`;
+              info.textContent = `${placeholders.privacyPolicyUpdateText} ${strFr}.`;
             } else if (pageSlug === 'conditions-dutilisation') {
-              info.textContent = `${placeholders.termsOfUseUpdateText} ${strFr}`;
+              info.textContent = `${placeholders.termsOfUseUpdateText} ${strFr}.`;
             }
           }
 
